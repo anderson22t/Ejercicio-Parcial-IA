@@ -1,0 +1,5 @@
+Tutor Inteligente de Inteligencia Artificial.
+Este MVP usa arquitectura RAG para responder preguntas de estudiantes.
+Las fases del ciclo SDD son: sdd-init, sdd-propose, sdd-spec, sdd-apply y sdd-verify.
+El sistema separa indexacion y consulta para cumplir el principio de responsabilidad unica.
+El flujo tecnico es: ingesta de documentos, chunking, embeddings, almacenamiento vectorial y recuperacion top-k.
